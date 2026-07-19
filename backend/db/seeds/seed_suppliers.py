@@ -2,7 +2,7 @@
 import asyncio
 from decimal import Decimal
 
-from backend.services.database import execute, fetch_all, get_pool
+from backend.services.database import execute, get_pool
 
 
 SUPPLIERS = [
