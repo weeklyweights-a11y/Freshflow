@@ -47,7 +47,7 @@ def embed_text(text: str, dimensions: int = 1024) -> list[float]:
             input_tokens = max(1, len(text) // 4)
             log_agent_call("titan_embed", input_tokens, 0, "titan")
             return emb
-        except Exception as e:
+        except Exception:
             if attempt == max_retries - 1:
                 raise
             time.sleep(2 ** attempt)

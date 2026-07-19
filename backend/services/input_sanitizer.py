@@ -1,7 +1,6 @@
 """Input sanitization and output validation for prompt-injection protection."""
 import re
 import logging
-from typing import Any
 
 from backend.services.sync_database import fetch_one_sync
 

@@ -1,5 +1,4 @@
 """GET /api/products, /api/products/search?q=, /api/products/{sku_id}."""
-from decimal import Decimal
 
 from fastapi import APIRouter, HTTPException, Query
 

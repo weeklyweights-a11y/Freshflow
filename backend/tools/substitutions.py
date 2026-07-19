@@ -4,7 +4,6 @@ from typing import Any
 
 from strands import tool
 
-from backend.agents.models import embed_text
 from backend.services.sync_database import fetch_all_sync, fetch_one_sync
 
 
@@ -85,7 +84,6 @@ def find_substitutions(sku_id: str, customer_id: str) -> str:
 
     # Get original product embedding for similarity sort
     orig_row = fetch_one_sync("SELECT embedding FROM products WHERE sku_id = $1", sku_id)
-    exclude_list = list(excluded_skus | {sku_id})
     if not orig_row or not orig_row.get("embedding"):
         # No embedding: get same subcategory, filter excluded, return first 3
         same_sub = fetch_all_sync(

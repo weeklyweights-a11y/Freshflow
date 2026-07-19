@@ -8,7 +8,7 @@ import time
 from pathlib import Path
 
 from backend.agents.orchestrator import run_orchestrator
-from backend.services.sync_database import fetch_all_sync, fetch_one_sync
+from backend.services.sync_database import fetch_all_sync
 
 
 def _load_tests() -> list[dict]:

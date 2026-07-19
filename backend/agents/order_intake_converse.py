@@ -213,7 +213,6 @@ def parse_order(raw_text: str, customer_id: str) -> dict:
         msg = output.get("message") or {}
         content = msg.get("content") or []
         # stopReason is at top level of response, not inside output
-        stop_reason = response.get("stopReason", "")
 
         # Always capture text blocks, even in rounds with tool_use
         text_this_round = _extract_text_from_message(content)
